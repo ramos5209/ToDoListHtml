@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.todo-container {
+    text-align: left;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    width: 380px;
+    border-radius: 10px;
+}
+
+h1 {
+    margin: 0 0 10px 0;
+}
+
+.input-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+#task-input, input[type="text"], input[type="password"] {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+button {
+    padding: 10px 14px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 320px;
+    overflow-y: auto;
+}
+
+li {
+    background-color: #fafafa;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+li .left {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex: 1;
+}
+
+li.completed .text {
+    text-decoration: line-through;
+    color: #777;
+}
+
+.small-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: #333;
+    padding: 6px 8px;
+    border-radius: 5px;
+}
+
+.small-btn:hover { background: rgba(0,0,0,0.04); }
+
+.link-btn {
+    text-decoration: none;
+    color: #ff4d4d;
+    font-size: 0.9em;
+}
+.error {
+    background: #ffe6e6;
+    color: #900;
+    padding: 8px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}

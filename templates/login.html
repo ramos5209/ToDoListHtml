@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login - ToDo</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="todo-container">
+    <h1>Entrar</h1>
+    {% if error %}
+      <div class="error">{{ error }}</div>
+    {% endif %}
+    <form method="post" action="{{ url_for('login') }}">
+      <input type="text" name="username" placeholder="Usuário" value="{{ username|default('') }}" required />
+      <input type="password" name="password" placeholder="Senha" required />
+      <button type="submit">Entrar</button>
+    </form>
+    <p style="font-size:0.9em;color:#666;margin-top:10px;">Usuário de teste: <strong>test</strong> / senha: <strong>1234</strong></p>
+
+    <!-- Link para a página de cadastro -->
+    <p style="font-size:0.9em;color:#666;margin-top:10px;">
+      Não tem uma conta? <a href="{{ url_for('signup') }}">Criar nova conta</a>
+    </p>
+  </div>
+</body>
+</html>
